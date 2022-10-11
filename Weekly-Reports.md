@@ -9,3 +9,5 @@ For each week, write the following whenever you do work on your project:
 – Task
 – Duration
 – Type of work
+
+**# Week 2**
