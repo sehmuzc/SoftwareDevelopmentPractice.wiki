@@ -1,0 +1,1 @@
+Every week, the research, documentation, coding efforts will be reflected.
