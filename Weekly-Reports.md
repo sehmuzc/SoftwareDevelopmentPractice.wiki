@@ -12,4 +12,4 @@ For each week, write the following whenever you do work on your project:
 – Duration
 – Type of work
 
-**# Week 2**
+# Week 2
