@@ -1,3 +1,5 @@
+# Week 1
+
 Every week, the research, documentation, coding efforts will be reflected.
 
 Objective: Track your effort in terms of time, task, and nature of work.
