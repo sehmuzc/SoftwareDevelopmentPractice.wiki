@@ -11,7 +11,7 @@ The git init command creates a new Git repository.
 It can be used to convert an existing, unversioned project to a Git repository or initialize a new, empty repository. 
 Most other Git commands are not available outside of an initialized repository, so this is usually the first command we should run in a new project.
 
-Init creates a .git directory.
+[Git Directory](https://github.com/sehmuzc/Boun1/blob/main/images/GitDirectory.png)
 
 Add and Commit are used to get stuff done.
 
