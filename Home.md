@@ -1,4 +1,4 @@
-This is the SWE573 Software Development Practice Wiki Page
+## This is the SWE573 Software Development Practice Home Page
 
 [Weekly Reports](https://github.com/sehmuzc/Boun1/wiki/Weekly-Reports)
 
