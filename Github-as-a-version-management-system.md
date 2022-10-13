@@ -12,4 +12,6 @@ It can be used to convert an existing, unversioned project to a Git repository o
 Most other Git commands are not available outside of an initialized repository, so this is usually the first command we should run in a new project.
 
 Init creates a .git directory.
+
 Add and Commit are used to get stuff done.
+
