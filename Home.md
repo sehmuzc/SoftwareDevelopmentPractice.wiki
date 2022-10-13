@@ -2,4 +2,4 @@
 
 [Weekly Reports](https://github.com/sehmuzc/Boun1/wiki/Weekly-Reports)
 
-[Wiki](https://github.com/sehmuzc/Boun1/wiki/Wikidata)
+[Wikidata](https://github.com/sehmuzc/Boun1/wiki/Wikidata)
