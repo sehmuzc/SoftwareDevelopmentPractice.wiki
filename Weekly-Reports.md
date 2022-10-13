@@ -1,15 +1,23 @@
-# Week 1
+# Week 1 
+4-11 October
 
-Every week, the research, documentation, coding efforts will be reflected.
+[Project repository](https://github.com/Handenurcoskun/softwareDevelopmentPractice) has been created
+[Git for ages 4 and up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) video watched to get started and learn the fundamental GitHub concepts: init, clone, add, commit, push, pull, branch, merge, checkout
+<html>
+<body>
+<!--StartFragment-->
 
-Objective: Track your effort in terms of time, task, and nature of work.
-Document your personal effort on your project repository in terms of task and effort.
-You will do this every week! This effort will be accumulated throughout the semester
-to reflect on the relation of effort the type of work.
+Task | Duration(hours)
+-- | --
+Open an account and create my first repository at github | 1
+Create Issues and Wiki Page at github | | 2
+Study Git, Watch Git For Ages 4 And Up (https://youtu.be/1ffBJ4sVUb4)| 4
+Prepare github Documentation | 2
+Make a research on Wikidata and prepare related documentation | | 4
 
-For each week, write the following whenever you do work on your project:
-– Task
-– Duration
-– Type of work
+<!--EndFragment-->
+</body>
+</html>
 
 # Week 2
+11-18 October
