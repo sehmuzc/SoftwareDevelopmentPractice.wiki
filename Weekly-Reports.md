@@ -10,10 +10,10 @@
 Task | Duration(hours)
 -- | --
 Open an account and create my first repository at github | 1
-Create Issues and Wiki Page at github | | 2
+Create Issues and Wiki Page at github | 2
 Study Git, Watch Git For Ages 4 And Up (https://youtu.be/1ffBJ4sVUb4)| 4
 Prepare github Documentation | 2
-Make a research on Wikidata and prepare related documentation | | 4
+Make a research on Wikidata and prepare related documentation | 4
 
 <!--EndFragment-->
 </body>
