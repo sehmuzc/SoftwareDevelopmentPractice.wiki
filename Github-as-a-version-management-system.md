@@ -15,3 +15,11 @@ Init command creates a Git Directory. This is how the directory looks like. [Git
 
 Add and Commit are used to get stuff done.
 
+??branch feature
+
+**Checkout** switches which label "commit" will advance.Moves HEAD to that label.Updates the working directory.
+
+ID represents content+author+date+log+previous commit. It is a checksum and every ID is unique. Every commit is unique, commits never change.
+Staging ares may be known as Index or Cache.
+
+
