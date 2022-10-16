@@ -21,3 +21,8 @@ Make a research on Wikidata and prepare related documentation | 4
 
 # Week 2
 11-18 October
+
+Task | Duration(hours)
+-- | --
+Make Research on Social Media Applications | 2
+Write down requirements about the social media application | 4
