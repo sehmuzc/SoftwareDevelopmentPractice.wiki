@@ -54,6 +54,7 @@ The git pull command is used to fetch and download content from a remote reposit
 Pull = Fetch + Merge.
 
 git fetch is a primary command used to download contents from a remote repository. git fetch is used in conjunction with git remote , git branch , git checkout , and git reset to update a local repository to the state of a remote.
+`git fetch <options> <remote name> <branch name>`
 
 # Clone
 Clones a repository into a newly created directory, creates remote-tracking branches for each branch in the cloned repository (visible using git branch --remotes), and creates and checks out an initial branch that is forked from the cloned repository’s currently active branch.
