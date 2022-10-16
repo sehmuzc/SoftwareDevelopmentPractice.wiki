@@ -22,4 +22,9 @@ Add and Commit are used to get stuff done.
 ID represents content+author+date+log+previous commit. It is a checksum and every ID is unique. Every commit is unique, commits never change.
 Staging ares may be known as Index or Cache.
 
+git checkout master switches to the branch master.
+git merge feature
 
+Push,Fetch,Pull are used to work with others.
+
+??git clone function is desribed?
