@@ -27,3 +27,8 @@ git merge feature
 Push,Fetch,Pull are used to work with others.
 
 ??git clone function is desribed?
+
+git status, git branch or git branch -r gives the current branch information to us.
+
+
+
