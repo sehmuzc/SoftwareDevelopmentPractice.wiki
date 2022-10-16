@@ -1,8 +1,10 @@
 # Week 1 
 4-11 October
 
-[Project repository](https://github.com/Handenurcoskun/softwareDevelopmentPractice) has been created
-[Git for ages 4 and up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) video watched to get started and learn the fundamental GitHub concepts: init, clone, add, commit, push, pull, branch, merge, checkout
+[Project repository](https://github.com/Handenurcoskun/softwareDevelopmentPractice) has been created.
+
+[Git for ages 4 and up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) video watched to get started and learn the fundamental GitHub concepts: init, clone, add, commit, push, pull, branch, merge, checkout.
+
 <html>
 <body>
 <!--StartFragment-->
@@ -21,6 +23,8 @@ Make a research on Wikidata and prepare related documentation | 4
 
 # Week 2
 11-18 October
+
+This week, we started with the requirements phase of the social media application, investigating similar apps like Pocket.
 
 Task | Duration(hours)
 -- | --
