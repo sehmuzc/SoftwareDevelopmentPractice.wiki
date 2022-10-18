@@ -25,6 +25,7 @@ What external events are associated with the product?
 What are the key business data requirements to capture and store for future use?
 
 -> What kind of recommendations can be presented to the users of this application?
+-> What kind of functions should exist other than taking notes, sharing, follow the sharings of other users?
 
 ***
 
