@@ -24,6 +24,10 @@ https://github.com/Fluentum/BOUN-SWE573---Software-Development-Practice-20217191
 
 -> What kind of functions should exist other than taking notes, sharing, follow the sharings of other users, search and browse?
 
+-> Should we able to show the latest, the most popular sharings?
+
+-> Should we have an admin role that can modify or delete user's content?
+
 ***
 
 Below are the requirements for the social media application. 
