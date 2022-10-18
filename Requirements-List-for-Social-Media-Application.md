@@ -24,6 +24,8 @@ What external events are associated with the product?
 
 What are the key business data requirements to capture and store for future use?
 
+-> What kind of recommendations can be presented to the users of this application?
+
 ***
 
 Below are the requirements for the social media application. 
