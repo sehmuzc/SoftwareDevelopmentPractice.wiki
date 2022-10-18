@@ -10,7 +10,7 @@ https://github.com/Fluentum/BOUN-SWE573---Software-Development-Practice-20217191
 
 ***
 
-# Eliciation Questions
+# Elicitation Questions
 
 What are some reasons why you or your colleagues would use the new product? ...
 How does this business requirement add value to your team and the entire organization?
