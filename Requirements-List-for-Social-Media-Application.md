@@ -12,11 +12,16 @@ https://github.com/Fluentum/BOUN-SWE573---Software-Development-Practice-20217191
 
 # Elicitation Questions
 
-What are some reasons why you or your colleagues would use the new product? ...
+What are some reasons why you or your colleagues would use the new product?
+
 How does this business requirement add value to your team and the entire organization?
-What goals might you have in mind that this product could help you accomplish? ...
-What problems do you expect this product to solve for you? ...
+
+What goals might you have in mind that this product could help you accomplish?
+
+What problems do you expect this product to solve for you?
+
 What external events are associated with the product?
+
 What are the key business data requirements to capture and store for future use?
 
 ***
