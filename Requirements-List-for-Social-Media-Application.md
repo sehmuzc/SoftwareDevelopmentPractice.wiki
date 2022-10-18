@@ -2,6 +2,10 @@ The most commonly used social media applications are Facebook, Youtube, Whatsapp
 
 # Scenario
 Personas and user stories should be here in a detailed way.
+----------
+The scenario should be detailed. The personas should have age, gender and other information detailing them. Personas behaviours, why what etc. should be detailed. The below link can be examined from Eren :) İncele bu tarz örnekleri burayı düzenle.
+
+https://github.com/Fluentum/BOUN-SWE573---Software-Development-Practice-2021719105-AliErenOhtaroglu/wiki/User-Stories---Requirements---Elicitation-Questions
 
 
 ***
@@ -25,12 +29,6 @@ Below are the requirements for the social media application.
 * I should be able to search in my saved items using the tags that I associated with them earlier.
 * The app may inform me about the number of items that specific link has been saved in the app and I may see how popular the data I save is.
 * The app may inform me about people that has saved the same links with me. 
-
-
-----------
-The scenario should be detailed. The personas should have age, gender and other information detailing them. Personas behaviours, why what etc. should be detailed. The below link can be examined from Eren :) İncele bu tarz örnekleri burayı düzenle.
-
-https://github.com/Fluentum/BOUN-SWE573---Software-Development-Practice-2021719105-AliErenOhtaroglu/wiki/User-Stories---Requirements---Elicitation-Questions
 
 
 
