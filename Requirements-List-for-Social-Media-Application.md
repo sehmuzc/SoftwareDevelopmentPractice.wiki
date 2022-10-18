@@ -1,5 +1,16 @@
 The most commonly used social media applications are Facebook, Youtube, Whatsapp, Instagram, Tiktok and Twitter so getting different data from all these social media applications would be important.
 
+# Scenario
+Personas and user stories should be here in a detailed way.
+
+
+***
+
+# Eliciation Questions
+There should be elicitation questions to better understand the requirements of the project. 
+
+***
+
 Below are the requirements for the social media application. 
 
 # Requirements List
