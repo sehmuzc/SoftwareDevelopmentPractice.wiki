@@ -28,6 +28,8 @@ https://github.com/Fluentum/BOUN-SWE573---Software-Development-Practice-20217191
 
 -> Should we have an admin role that can modify or delete user's content?
 
+-> Should we have notifications when someone else comments or gives a reaction about my contributions?
+
 ***
 
 Below are the requirements for the social media application. 
