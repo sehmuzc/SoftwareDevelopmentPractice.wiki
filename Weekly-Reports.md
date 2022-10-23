@@ -30,3 +30,14 @@ Task | Duration(hours)
 -- | --
 Make Research on Social Media Applications | 2
 Write down requirements about the social media application | 4
+
+# Week 3
+18-25 October
+
+Task | Duration(hours)
+-- | --
+Make Research on Social Media Applications | 2
+Update Scenario, Elicitation Questions, Persona Information | 2
+Research on Mock-Up Preparing and Create Mock-Ups | 2
+
+
