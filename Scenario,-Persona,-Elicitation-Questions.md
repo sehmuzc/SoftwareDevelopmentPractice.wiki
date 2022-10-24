@@ -51,11 +51,3 @@ Below are the requirements for the social media application.
 * The app may inform me about people that has saved the same links with me. 
 
 
-------------------
-Mockups yapacağız next week. What will it look like? High level mockup hazırlanacak.
-Persona name, specific posts, how will she contribute? This is the way it looks. High level mockup with specific content, detaylı örnek olmalı. 
-Content nedir, matematik ile mi ilgili vb. detaylı olması lazım. 
-
-
-
-
