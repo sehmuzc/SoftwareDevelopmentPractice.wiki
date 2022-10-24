@@ -17,4 +17,11 @@ Here are the mockups for the social media application.
 
 ![Web Site Main Page After Login](https://github.com/sehmuzc/Boun1/blob/main/images/Mockup2_MainPage.png)
 
+* When the user selects at least one favorite person, then he will be able to view the list of his favorite users. He will later able to delete a favorite user and no more follow the posts of that user. 
+* The user should be able to do the following actions on his saved posts.
+1. Share: The user should be able to share a post he previously saved. 
+1. Tag: The user should be able to give a name to the posts he saved, so that he can later filter them according to the tag.
+1. Delete: The user should be able to delete a saved post.
+1. Information: The user should be able to see the content of the post and the username who posted the related content.
+
 ![Saved Posts and Favorite People Sections](https://github.com/sehmuzc/Boun1/blob/main/images/Mockup3_SavedPostsandFavoritePeople.png)
