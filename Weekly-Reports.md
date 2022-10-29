@@ -40,4 +40,13 @@ Make Research on Social Media Applications | 2
 Update Scenario, Elicitation Questions, Persona Information | 2
 Research on Mock-Up Preparing and Create Mock-Ups | 2
 
+# Week 4
+25 October-1 November
+This week has been one of the hardest ones up to now.
+
+Task | Duration(hours)
+-- | --
+Setting the Django Environment | 8
+Installing MySQL and connecting with Django | 4
+Creating an easy demo project | 8
 
