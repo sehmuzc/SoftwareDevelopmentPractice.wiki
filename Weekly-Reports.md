@@ -49,4 +49,5 @@ Task | Duration(hours)
 Setting the Django Environment | 8
 Installing MySQL and connecting with Django | 4
 Creating an easy demo project | 8
+Starting to work on the Social Media Application | 12
 
