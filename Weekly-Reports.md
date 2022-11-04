@@ -51,3 +51,9 @@ Installing MySQL and connecting with Django | 4
 Creating an easy demo project | 8
 Starting to work on the Social Media Application | 12
 
+# Week 5
+1-8 November
+
+Task | Duration(hours)
+-- | --
+User and Register Phase of Social Media Application | 32
