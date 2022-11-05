@@ -1,5 +1,7 @@
 # Project Description
-In our project, a social media application will be prepared. The scenario, persona, elicitation questions are as follows.
+A social media application will be prepared so that the users of this application will be able to save their social media content and share with other users of the system.
+
+The scenario, persona, elicitation questions of this project are as follows.
 The requirements of the project will be detailed in the Requirements section.
 
 # Persona and Use Cases
