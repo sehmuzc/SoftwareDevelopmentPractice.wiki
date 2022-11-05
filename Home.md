@@ -27,9 +27,7 @@ Gürdal is a professor at the age of 50 working on machine learning field in the
 
 -> Should we have an admin role that can modify or delete user's content?
 
--> Should we have notifications when someone else comments or gives a reaction about my contributions?
-
--> What are some reasons why you or your colleagues would use the new product?
+-> What are some reasons why you or your colleagues would use this application?
 
 -> What goals might you have in mind that this product could help you accomplish?
 
@@ -38,22 +36,6 @@ Gürdal is a professor at the age of 50 working on machine learning field in the
 -> What are the key business data requirements to capture and store for future use?
 
 ***
-
-Below are the requirements for the social media application. 
-
-# Requirements List
-
-* The application should be able to save the video links of Youtube.
-* The application should be able to links of the tweets on Twitter, or the links of Instagram posts.
-* I should be able to share the links of content that I found interesting on Youtube, Twitter or Instagram. 
-* I should be able to see all the tweets, Instagram posts and Youtube links that I saved as a list.
-* The list of saved items should contain information about the social media application, date&time of the content saving time and contents short info.
-* I should be able to tag the items that I saved into my app in my own words such as "must watch later", "funny", "critical".
-* I should be able to share my list with others so that they can see the content that I find interesting.
-* I should be able to search in my saved items using the tags that I associated with them earlier.
-* The app may inform me about the number of items that specific link has been saved in the app and I may see how popular the data I save is.
-* The app may inform me about people that has saved the same links with me. 
-
 
 # Functional Requirements
 The social media application will provide the users the ability to save social media content (blogpost) that they are interested in. 
