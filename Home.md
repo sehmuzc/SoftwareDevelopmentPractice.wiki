@@ -55,3 +55,57 @@ Below are the requirements for the social media application.
 * The app may inform me about people that has saved the same links with me. 
 
 
+# Functional Requirements
+The social media application will provide the users the ability to save social media content (blogpost) that they are interested in. 
+A blogpost is content that the users will be recording in the application and it will be consisting of below information.
+* 	Title
+* 	Content
+* 	Author
+* 	Date and Time
+* 	Link (URL of the post from various social media applications)
+
+The users will also be able to view the blogposts of other users of the application. The users will also have the ability to view the profiles of other users and the blogposts of those users.
+The users will also have the ability to search different topics so that they can find related blogposts. The users will also be able to create spaces, which will give the users ability to share blogposts on a specific topic such as “Bosphorus University”. 
+The application will be consisting of the below steps:
+1. Home Page
+1. Registration Page
+1. Login Page
+1. Profile (View and Update)
+1. Create Blogpost
+1. Search Blogposts
+1. Create and View Spaces
+1. Friends Page
+
+## Home Page
+1.	Users shall be able to view the links to the main sections of the application when they open the home page of the application.
+a.	Home
+b.	Register
+c.	Login / Logout
+d.	Friends
+e.	Spaces
+f.	Profile
+g.	Blogpost Entry
+2.	If the user has not completed the login process then he can only see the contents that will be visible to non-logged in users which are homepage, login page and register page.
+3.	If the user completes the login process successfully then he shall be able to view the main sections of the application below:
+a.	Home
+b.	Logout
+c.	Friends
+d.	Spaces
+e.	Profile
+f.	Blogpost Entry
+4.	Register and Login links on the homepage shall not be visible to logged in users.
+
+## Register
+1.	When a user clicks on the register link the “Register Page” shall be opened.
+2.	User shall only be able to register after successfully completing the below information on the Register Page:
+o	Username
+o	E-Mail Address
+o	First Name
+o	Last Name
+o	Password 
+3.	A user shall not be able to complete the registration process with a username that already exists in the system.
+4.	A user shall enter password information twice so that he does not mistakenly enter a password and complete the registration with a wrong password.
+
+## Login / Logout
+
+
