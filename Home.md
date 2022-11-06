@@ -90,4 +90,35 @@ o	Password
 
 ## Login / Logout
 
+1.	When a non-logged in user clicks on the Login link the “Login Page” shall be opened.
+2.	A user shall be able to login to the website by using the correct username and password combination that he created at the registration process.
+3.	A user shall not be able to login if the password does not match the password of the username he provided.
+4.	If the user completes the login process successfully then he shall be able to view the main sections of the application below:
+o	Home
+o	Logout
+o	Friends
+o	Spaces
+o	Profile
+o	Blogpost Entry
+5.	Logout link shall only be visible for logged in users.
+6.	Whenever a user clicks on the logout link the logout page shall be opened and the user shall see the information that he is logged out.
+7.	After the user has logged out of the system he shall not be able to view the profile page and the blogposts and he shall not be able create a blogpost entry.
+
+## Friends
+1.	A user shall be able to get friends with the other users of the application.
+2.	A user shall be able to view all his friends in the friends section of the webpage.
+3.	When a user becomes a friend with an other user, he shall be able to view the blogposts of that friend user. 
+4.	A user shall be able to view the profile page of his friends.
+
+## Spaces
+1.	The users shall have the ability to search different topics so that they can find related blogposts. 
+2.	The users will also be able to create spaces, which will give the users ability to share blogposts on a specific topic such as “Bosphorus University”. 
+3.	The users shall be able to view all the blogposts related to a space in this section.
+
+##Profile
+1.	The users shall have the ability to view their profile from the My Profile section of the application.
+2.	The users should have the ability to add a profile picture.
+3.	The users shall have the ability to view their profile information such as username and e-mail address, first and last name.
+4.	The users shall have the ability to update their name and e-mail address information but they should not have the ability to update their username from this section.
+
 
