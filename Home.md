@@ -115,10 +115,11 @@ o	Blogpost Entry
 2.	The users will also be able to create spaces, which will give the users ability to share blogposts on a specific topic such as “Bosphorus University”. 
 3.	The users shall be able to view all the blogposts related to a space in this section.
 
-##Profile
+## Profile
 1.	The users shall have the ability to view their profile from the My Profile section of the application.
 2.	The users should have the ability to add a profile picture.
 3.	The users shall have the ability to view their profile information such as username and e-mail address, first and last name.
 4.	The users shall have the ability to update their name and e-mail address information but they should not have the ability to update their username from this section.
 
+## Blogpost Entry
 
