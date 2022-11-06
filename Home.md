@@ -76,6 +76,9 @@ d.	Spaces
 e.	Profile
 f.	Blogpost Entry
 4.	Register and Login links on the homepage shall not be visible to logged in users.
+5.	Users shall be able to view the blogposts that they previously saved in the homepage.
+6.	Users shall be able to view the blogposts of their friends. (The friends section will be detailed below.)
+7.	Users shall be able to delete their own blogspots if they want not to see the posts anymore.
 
 ## Register
 1.	When a user clicks on the register link the “Register Page” shall be opened.
@@ -121,8 +124,12 @@ o	Blogpost Entry
 3.	The users shall have the ability to view their profile information such as username and e-mail address, first and last name.
 4.	The users shall have the ability to update their name and e-mail address information but they should not have the ability to update their username from this section.
 
-## Blogpost Entry
-
+## Blogpost Entry, Update, Delete
+1.	The users shall have the ability to create blogposts with entering the title, content (note about the blogpost) and URL of the related web page.
+2.	Title and the URL fields shall be optional for blogpost entry.
+3.	The date, time and author of the blogpost should be recorded in the system.
+4.	 The users shall be able to update the title, content and URL of a blogspot. Whenever an update occurs, the timestamp should be updated.
+5.	The users shall be able to delete their own blogposts.
 
 
 # Non-Functional Requirements
