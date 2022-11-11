@@ -57,3 +57,11 @@ Starting to work on the Social Media Application | 12
 Task | Duration(hours)
 -- | --
 User and Register Phase of Social Media Application | 32
+
+# Week 6
+8-15 November
+
+Task | Duration(hours)
+-- | --
+Django Tutorials Watching | 4
+Profile Page and Update Profile Functions Added | 16
