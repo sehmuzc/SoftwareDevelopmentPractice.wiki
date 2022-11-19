@@ -65,3 +65,11 @@ Task | Duration(hours)
 -- | --
 Django Tutorials Watching | 4
 Profile Page and Update Profile Functions Added | 16
+
+# Week 7
+15-22 November
+
+Task | Duration(hours)
+-- | --
+Django Tutorials Watching | 4
+Post Detail and Post Entry Functions Added | 16
