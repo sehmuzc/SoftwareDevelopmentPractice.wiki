@@ -73,3 +73,12 @@ Task | Duration(hours)
 -- | --
 Django Tutorials Watching | 4
 Post Detail and Post Entry Functions Added | 16
+
+# Week 8
+22-29 November
+
+Task | Duration(hours)
+-- | --
+Django and Docker Tutorials Watching | 8
+Post Update and Delete Functions Added| 4
+Following Friends Section Added | 16
