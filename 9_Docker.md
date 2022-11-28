@@ -28,7 +28,8 @@ docker run hello-world
 ## List Docker images
 docker image ls
 
-## List Docker containers (running, all, all in quiet mode)
+## List Docker containers that are running
 docker container ls
+
+## List all Docker containers
 docker container ls --all
-docker container ls -aq
