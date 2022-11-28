@@ -16,27 +16,6 @@ Murat is a business analyst working at an insurance company, he is 30 years old 
 Gürdal is a professor at the age of 50 working on machine learning field in the UAE. He is a very hardworking person and he likes to browse on the Internet always to learn new things on his field. He also likes to visit new countries in the world and to decide on the country to visit he likes to get information about different cities in the world. He would like to have a list of his social media posts and would like to categorise these into business & leisure as he does not want to mix different content.
 
 ***
-
-# Elicitation Questions
-
--> What kind of recommendations can be presented to the users of this application?
-
--> What kind of functions should exist other than taking notes, sharing, follow the sharings of other users, search and browse?
-
--> Should we able to show the latest, the most popular sharings?
-
--> Should we have an admin role that can modify or delete user's content?
-
--> What are some reasons why you or your colleagues would use this application?
-
--> What goals might you have in mind that this product could help you accomplish?
-
--> What problems do you expect this product to solve for you?
-
--> What are the key business data requirements to capture and store for future use?
-
-***
-
 # Functional Requirements
 The social media application will provide the users the ability to save social media content (blogpost) that they are interested in. 
 A blogpost is content that the users will be recording in the application and it will be consisting of below information.
