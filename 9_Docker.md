@@ -33,3 +33,12 @@ docker container ls
 
 ## List all Docker containers
 docker container ls --all
+
+
+--------
+# Requirements.Txt File
+
+`pip freeze` command shows the list of all the modules that has been installed for the project.
+
+`pip freeze > requirements.txt`
+This command creates a requirements.txt file including the modules installed for the project.
