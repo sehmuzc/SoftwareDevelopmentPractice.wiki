@@ -1,5 +1,6 @@
 # What is Docker?
 Docker is an open-source tool that is used for the development, testing and deployment of containerized applications.
+Docker is a platform for building and running applications in containers. This allows us to package our applications and the dependencies into a single, self-contained unit that can be easily deployed and run on any machine. To Dockerize a Django project, we must first create a Dockerfile for the project in our base directory. Then we can run the image to create a Docker container for our Django project. You can set your requirements in the requirements.txt file in the base directory. Also it is a good practice to use dockercompose.yaml file to run the Docker containers.
 
 Regardless of the specifications of the servers hosting the Django application, Docker isolates the related program and its dependencies and guarantees consistent running of the application by other users of the application.
 
