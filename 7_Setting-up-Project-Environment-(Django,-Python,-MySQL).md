@@ -6,9 +6,6 @@ For database part I installed MySQL using the notes in [MySQL Notes for Django](
 
 After creating the project I have deployed the project on github following the information on [Deployment on Github](https://www.javatpoint.com/django-deploy-on-github)
 
---------
-Pillow has been installed inside the project with the command below. The Pillow library contains basic image processing functionality.
 
-`>pip install Pillow`
 
 
