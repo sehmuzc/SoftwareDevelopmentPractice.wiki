@@ -29,4 +29,8 @@ Here are example commands that can be used for image attributes.
 
  `user.profile.image.url`
 
+--------
+Pillow has been installed inside the project with the command below. The Pillow library contains basic image processing functionality. It provides a wide range of functions and classes for manipulating, reading, and writing images in various formats.
+
+`>pip install Pillow`
 
