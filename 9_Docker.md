@@ -44,3 +44,15 @@ docker container ls --all
 
 `pip freeze > requirements.txt`
 This command creates a requirements.txt file including the modules installed for the project.
+
+
+# Docker Compose Commands
+Here are some of the most popular Docker Compose commands:
+
+`docker-compose up` This command is used to create and start the services defined in a Docker Compose file. When you run this command, Docker Compose reads the docker-compose.yml file in the current directory and creates and starts the specified services.
+
+`docker-compose down` This command is used to stop and remove the services created by the up command. It stops the services and removes the containers, networks, and volumes created by the up command.
+
+`docker-compose build `This command is used to build the Docker images for the services defined in a Docker Compose file. It reads the Dockerfile for each service and builds the corresponding Docker image.
+
+You will need to use docker-compose up and down commands everytime you start your containers in Docker. 
