@@ -82,3 +82,13 @@ Task | Duration(hours)
 Django and Docker Tutorials Watching | 8
 Post Update and Delete Functions Added| 4
 Following Friends Section Added | 16
+
+# Week 9
+29 November - 6 December
+Dockerisation Completed | 12
+Search Function and Tags Part Added | 8
+
+# Week 10
+6 - 13 December
+AWS Deployment Research | 12
+Comment Section Added | 12
