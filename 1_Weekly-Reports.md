@@ -85,10 +85,16 @@ Following Friends Section Added | 16
 
 # Week 9
 29 November - 6 December
+
+Task | Duration(hours)
+-- | --
 Dockerisation Completed | 12
 Search Function and Tags Part Added | 8
 
 # Week 10
 6 - 13 December
+
+Task | Duration(hours)
+-- | --
 AWS Deployment Research | 12
 Comment Section Added | 12
