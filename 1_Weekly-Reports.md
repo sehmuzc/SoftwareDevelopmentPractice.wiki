@@ -98,3 +98,16 @@ Task | Duration(hours)
 -- | --
 AWS Deployment Research | 12
 Comment Section Added | 12
+
+# Week 11
+13 - 20 December
+Task | Duration(hours)
+-- | --
+AWS Deployment | 12
+
+# Week 12
+Task | Duration(hours)
+-- | --
+20 - 27 December
+Final Release Creation | 4
+Manual Tests | 4
