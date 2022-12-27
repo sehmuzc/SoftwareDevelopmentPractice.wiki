@@ -106,8 +106,8 @@ Task | Duration(hours)
 AWS Deployment | 12
 
 # Week 12
+20 - 27 December
 Task | Duration(hours)
 -- | --
-20 - 27 December
 Final Release Creation | 4
 Manual Tests | 4
