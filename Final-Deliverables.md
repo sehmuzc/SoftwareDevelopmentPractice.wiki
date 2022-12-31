@@ -1,3 +1,4 @@
+The deployed application link, the video detailing the functionalities, the final release in github and the project final report link are as follows.
 
 [MemoryBox Application](http://54.89.208.162:8000/)
 
