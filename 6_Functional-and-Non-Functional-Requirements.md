@@ -88,9 +88,9 @@ o	Blogpost Entry
 
 ## Blogpost Entry, Update, Delete
 1.	The users shall have the ability to create blogposts with entering the title, content (note about the blogpost) and URL of the related web page.
-2.	Title and the URL fields shall be optional for blogpost entry.
+2.	Title, content and the URL fields shall be optional for blogpost entry.
 3.	The date, time and author of the blogpost should be recorded in the system.
-4.	 The users shall be able to update the title, content and URL of a blogspot. Whenever an update occurs, the timestamp should be updated.
+4.	The users shall be able to update the title, content and URL of a blogspot.
 5.	The users shall be able to delete their own blogposts.
 
 
