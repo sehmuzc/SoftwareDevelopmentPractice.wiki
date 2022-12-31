@@ -10,10 +10,9 @@ Here are the mockups for the social media application.
 
 
 * When an authenticated user (logged in using his login credentials) comes to the webpage, he will be able to view and use the different sections below.
-1. The user will be able to select his favorite hashtags and by selecting these he will later be able to view the related posts.
-1. The user will be able to see the Trending Posts which will show the most popular posts of different users.
-1. The user will be able to select a favorite user of Twitter so that he can later follow the related posts, retweets and likes of that user.
-1. The user will be able to view the posts he previously saved in to the application in a section. 
+1. The user will be able to see the popular posts which will show the most recent posts of different users.
+1. The user will be able to follow an other user so that he can later follow the related posts of that user.
+1. The user will be able to view the posts he previously saved into the application in a section. 
 
 ![Web Site Main Page After Login](https://github.com/sehmuzc/Boun1/blob/main/images/Mockup2_MainPage.png)
 
