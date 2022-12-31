@@ -111,3 +111,10 @@ Task | Duration(hours)
 -- | --
 Final Release Creation | 4
 Manual Tests | 4
+
+# Week 13
+27 December - 3 January
+Task | Duration(hours)
+-- | --
+Final Report Creation | 12
+Prepare for the Final Exam | :)
